@@ -1,0 +1,59 @@
+.profile-page {
+  background: #1e1e1e;
+  padding: 1.5rem;
+  border-radius: 16px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+  text-align: center;
+  max-width: 400px;
+  margin: auto;
+}
+
+.profile-avatar {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  margin-bottom: 1rem;
+}
+
+.status {
+  color: #ccc;
+  margin-bottom: 1rem;
+}
+
+.edit-section input {
+  width: 80%;
+  margin: 0.3rem auto;
+  display: block;
+  padding: 0.5rem;
+  border-radius: 8px;
+  border: none;
+}
+
+.edit-section button,
+.profile-page button {
+  background: #2f8bfd;
+  border: none;
+  color: white;
+  padding: 0.5rem 1rem;
+  margin-top: 0.5rem;
+  border-radius: 999px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.edit-section button:hover,
+.profile-page button:hover {
+  background: #1d6edb;
+}
+
+.profile-stats {
+  list-style: none;
+  padding: 0;
+  margin-top: 1.5rem;
+  text-align: left;
+  color: #ddd;
+}
+
+.profile-stats li {
+  margin-bottom: 0.5rem;
+}

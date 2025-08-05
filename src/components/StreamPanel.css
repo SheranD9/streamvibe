@@ -1,0 +1,84 @@
+.stream-panel {
+  background: #1e1e1e;
+  padding: 1rem;
+  border-radius: 16px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+  max-width: 400px;
+  margin: auto;
+  text-align: center;
+}
+
+.status {
+  font-size: 1.4rem;
+  margin: 0.5rem 0;
+  font-weight: bold;
+}
+
+.live {
+  color: #ff4d6d;
+}
+
+.offline {
+  color: #999;
+}
+
+.status-button {
+  background: #2f8bfd;
+  border: none;
+  padding: 0.6rem 1.2rem;
+  color: white;
+  border-radius: 999px;
+  font-size: 1rem;
+  cursor: pointer;
+  margin-bottom: 1rem;
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+.status-button:hover {
+  background: #1d6edb;
+  transform: scale(1.05);
+}
+
+.highlight-list {
+  display: grid;
+  gap: 1rem;
+  margin: 1rem 0;
+}
+
+.highlight-card {
+  background: #2b2b2b;
+  border-radius: 8px;
+  overflow: hidden;
+  text-align: left;
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+
+.highlight-card:hover {
+  transform: scale(1.03);
+  background-color: #333;
+}
+
+.highlight-card img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.highlight-info {
+  padding: 0.5rem;
+  font-size: 0.9rem;
+  color: #ddd;
+}
+
+.stats-list {
+  list-style: none;
+  padding: 0;
+  margin: 1rem 0 0;
+  text-align: left;
+  color: #ccc;
+}
+
+.stats-list li {
+  margin-bottom: 0.5rem;
+}
